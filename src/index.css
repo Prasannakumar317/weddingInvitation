@@ -1,0 +1,124 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --color-royal-burgundy: #650f29;
+    --color-champagne-gold: #d4af37;
+    --color-warm-ivory: #fff8e7;
+    --color-blush-pink: #e8b4b8;
+    --color-emerald-green: #123f35;
+    --color-dark-maroon: #350b18;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    overflow-x: clip;
+  }
+
+  body {
+    font-family: 'Poppins', system-ui, -apple-system, sans-serif;
+    background-color: #fff8e7;
+    color: #350b18;
+    overflow-x: clip;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  .font-serif-royal {
+    font-family: 'Cormorant Garamond', 'Playfair Display', Georgia, serif;
+  }
+
+  .font-display-playfair {
+    font-family: 'Playfair Display', 'Cormorant Garamond', Georgia, serif;
+  }
+
+  .font-script-couple {
+    font-family: 'Great Vibes', cursive;
+  }
+}
+
+/* Custom utility classes for the Royal Indian Luxury Wedding aesthetic */
+.bg-royal-gradient {
+  background: radial-gradient(circle at 50% 25%, #7e1535 0%, #650f29 48%, #350b18 100%);
+}
+
+.bg-ivory-parchment {
+  background: radial-gradient(circle at 50% 0%, #fffdf7 0%, #fff8e7 60%, #f9ecd2 100%);
+}
+
+.text-gold-gradient {
+  background: linear-gradient(135deg, #f9e6a2 0%, #d4af37 45%, #f5da81 75%, #aa811a 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.border-gold-foil {
+  border-image: linear-gradient(135deg, #f5da81, #d4af37, #9e7715, #f5da81) 1;
+}
+
+.shadow-royal {
+  box-shadow:
+    0 24px 60px -15px rgba(53, 11, 24, 0.28),
+    0 0 0 1px rgba(212, 175, 55, 0.25);
+}
+
+.shadow-gold-glow {
+  box-shadow:
+    0 0 28px rgba(212, 175, 55, 0.35),
+    0 10px 25px -8px rgba(53, 11, 24, 0.4);
+}
+
+@keyframes spinSlow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes floatGentle {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-7px);
+  }
+}
+
+@keyframes shimmerPulse {
+  0%,
+  100% {
+    opacity: 0.45;
+  }
+  50% {
+    opacity: 0.9;
+  }
+}
+
+.animate-spin-slow {
+  animation: spinSlow 60s linear infinite;
+}
+
+.animate-float-gentle {
+  animation: floatGentle 4.5s ease-in-out infinite;
+}
+
+.animate-shimmer-pulse {
+  animation: shimmerPulse 3.5s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-spin-slow,
+  .animate-float-gentle,
+  .animate-shimmer-pulse {
+    animation: none !important;
+  }
+}
